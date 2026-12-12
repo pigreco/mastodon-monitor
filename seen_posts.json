@@ -74,9 +74,6 @@
     "https://fosstodon.org/@underdarkGIS/117473909648414917"
   ],
   "https://fosstodon.org/tags/qgis.rss": [
-    "https://hachyderm.io/@tomo/117048561664964556",
-    "https://mastodon.social/@65dBnoise/117049413172895903",
-    "https://mapstodon.space/@stevefaeembra/117049790135821280",
     "https://nfdi.social/@nfdi4objects/117052708311647726",
     "https://mastodon.social/@geoObserver/117053225588756656",
     "https://chaos.social/@jspath55/117056555090283870",
@@ -576,7 +573,12 @@
     "https://mastodon.social/@Quarticle/117761741783684701",
     "https://mementomori.social/@juergen_hubert/117765275056494809",
     "https://mountains.social/@natcbr/117765978222273968",
-    "https://mementomori.social/@juergen_hubert/117766215493511350"
+    "https://mementomori.social/@juergen_hubert/117766215493511350",
+    "https://mementomori.social/@juergen_hubert/117767785701739739",
+    "https://chaos.social/@jspath55/117768016535787334",
+    "https://cztwitter.cz/@juhele/117768324095586405",
+    "https://c.im/@jm_favreau/117768813142879007",
+    "https://en.osm.town/@Supaplex030/117769846058495443"
   ],
   "https://fosstodon.org/@qgis.rss": [
     "https://fosstodon.org/@qgis/115723464870647180",
